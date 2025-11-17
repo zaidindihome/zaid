@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Pop-up</title>
+    <style>
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="showPopup()">Tampilkan Pop-up</button>
+    <button onclick="alert('Ini alert biasa')">Alert Browser</button>
+    <button onclick="confirmAction()">Konfirmasi</button>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup">
+        <h3>Judul Pop-up</h3>
+        <p>Ini adalah pesan pop-up kustom!</p>
+        <button onclick="closePopup()">Tutup</button>
+    </div>
+
+    <script>
+        // Pop-up kustom
+        function showPopup() {
+            document.getElementById('popup').style.display = 'block';
+            document.getElementById('overlay').style.display = 'block';
+        }
+
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+            document.getElementById('overlay').style.display = 'none';
+        }
+
+        // Alert browser native
+        function confirmAction() {
+            const result = confirm("Apakah Anda yakin?");
+            if (result) {
+                alert("Anda memilih Ya!");
+            } else {
+                alert("Anda memilih Tidak!");
+            }
+        }
+
+        // Prompt input
+        function getInput() {
+            const name = prompt("Masukkan nama Anda:");
+            if (name) {
+                alert(`Halo, ${name}!`);
+            }
+        }
+    </script>
+</body>
+</html>

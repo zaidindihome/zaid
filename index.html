@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Klasik - DUCKX X7</title>
+    <link rel="stylesheet" href="style.css">  
+    <link href="pass.html" rel="stylesheet">
+    
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">DUCKX X7</div>
+        <nav>
+            <ul>
+                <li><a href="#home">BERANDA</a></li>
+                <li><a href="#gallery">PILIHAN</a></li>
+                <li><a href="#rating">RATING</a></li>
+                <li><a href="#shopping">FAVORIT</a></li>
+            
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="section home-section">
+        <h1>MET datng</h1>
+        <h2>Berkarya anak bangsa Harumkan Bangsa</h2>
+        <p>Berkaya Berkreasi Berreaksi Perbanyakasik</p><br>
+        <a href="#gallery" class="button-klasik">Lihat Maha karya</a>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+        <h2> Karya Pilihan</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="gambar 5.jpeg" width="400" height="600"></div> 
+            
+
+            <div class="gallery-item"><img src="download (5).jpg" width="400" height="600"></div>
+       
+            </div>
+              <div class="gallery-grid">
+            <div class="gallery-item"><img src="gambar 2.jpeg" width="400" height="600"></div> 
+            <div class="gallery-item"><img src="gambar 3.jpeg" width="400" height="600"></div>
+       
+            </div>
+    </section>
+
+    <section id="rating" class="section rating-section">
+        <h2>Rating & Komentar</h2>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"apa itu bro"</p>
+                <span>— Hatsueksdi</span>
+            </div>
+            <div class="testimoni">
+                <p>"goreng pisan"</p>
+                <span>— piwpiwpiwww</span>
+            </div>
+        </div>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"Admin hideung"</p>
+                <span>— IRRAD</span>
+            </div>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"Admin belegug"</p>
+                <span>— Nerooily</span>
+            </div>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"GUGUN"</p>
+                <span>— Coup de Grace</span>
+            </div>
+       
+            <div class="testimoni">
+                <p>"Pake pensil apa bang"</p>
+                <span>— Sigma </span>
+            </div>
+        </div>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"Mana nu ngomong sepuh teh"</p>
+                <span>— Pabru</span>
+            </div>
+            <div class="testimoni">
+                <p>"Gambar bareng bang bisa gak?"</p>
+                <span>— Eru</span>
+            </div>
+        </div>
+        <div class="rating-list">
+            <div class="testimoni">
+                <p>"Adu gambar "</p>
+                <span>— DIm joung</span>
+            </div>
+            <div class="testimoni">
+                <p>"Mapuk na mana id"</p>
+                <span>— Tabito san</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="shopping" class="section shopping-section">
+        <h2>Karya</h2>
+        <div class="shop-item">
+
+             <button onclick="showPopup()">Tampilkan Pop-up</button>
+
+              <div class="overlay" id="overlay"></div>
+    <div class="popup" id="popup">
+        <p>Ini adalah pesan pop-up kustom!</p>
+        <button onclick="closePopup()">Tutup</button>
+    </div>
+
+      <script>
+        // Pop-up kustom
+        function showPopup() {
+            document.getElementById('popup').style.display = 'block';
+            document.getElementById('overlay').style.display = 'block';
+        }
+
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+            document.getElementById('overlay').style.display = 'none';
+        }
+     </script>
+      <style>
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+        }
+    </style>
+            <span class="price"></span>
+
+        </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 DUCKXX. Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
